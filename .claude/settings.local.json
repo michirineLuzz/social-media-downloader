@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node server.js)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :3000)",
+      "Bash(taskkill /F /PID 17880)",
+      "Bash(taskkill //F //PID 17880)",
+      "Bash(taskkill /F /PID 19520)",
+      "Bash(taskkill //F //PID 19520)",
+      "Bash(dir /b)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
